@@ -1,0 +1,10 @@
+.DS_Store
+
+# Kept on this Mac only, never in this repository:
+# the four earlier style studies, the raw Instagram archive and loose client photos.
+/images/
+/impeccable/
+/taste/
+/kubrick-style/
+/apple-style/
+/.impeccable/
