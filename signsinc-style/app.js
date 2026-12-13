@@ -31,7 +31,6 @@ const WORK = [
   { file: 'abu-jamal-cafe-gold-letters-day', size: [1638, 1536], client: 'Abu Jamal Café', note: 'Gold Arabic 3D letters on a black fascia', tags: ['letters', 'shopfront', 'arabic'] },
   { file: 'ruby-shakes-neon', size: [1152, 1537], client: 'Ruby Shakes', note: 'Three-colour LED neon logo', tags: ['neon'] },
   { file: 'tamr-w-asal-sweets-corner-night', size: [1536, 2048], client: 'Tamr w Asal', note: 'Corner sweets shop, gold Arabic letters', tags: ['shopfront', 'arabic'] },
-  { file: 'q-burger-sub-install', size: [885, 953], client: 'Q Burger Sub', note: 'Install day: letters going up on a slatted fascia', tags: ['install', 'letters', 'arabic'] },
   { file: 'plexi-class-neon-showroom', size: [1152, 1610], client: 'Plexi Class showroom', note: 'LED neon shapes across the showroom wall', tags: ['neon', 'interior'] },
   { file: 'dental-aura-halo-letters', size: [1638, 1536], client: 'Dental Aura', note: 'Halo-lit letters on a reception wall', tags: ['halo', 'interior'] },
   { file: 'ismail-juice-neon', size: [1152, 751], client: 'Ismail Juice', note: 'Red script LED neon with a juice glass', tags: ['neon'] },
